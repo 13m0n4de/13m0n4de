@@ -21,4 +21,4 @@
 
 ### Contributions
 
-[![GitAll contributions](./assets/gitall.svg)](https://gitall.app)
+![heatmap](./assets/heatmap.svg)
