@@ -1,0 +1,41 @@
+name: Update Heatmap SVG
+on:
+  schedule:
+  - cron: '42 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update-svg:
+    name: Update Heatmap SVG
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Install dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y libcurl4-openssl-dev
+
+    - name: Build and run git-heatmap
+      run: |
+        curl -fsSL 'https://github.com/c3lang/c3c/releases/latest/download/c3-linux-static.tar.gz' | tar -xz -C /tmp
+        git clone --depth 1 'https://codeberg.org/13m0n4de/git-heatmap' /tmp/git-heatmap
+        (cd /tmp/git-heatmap && /tmp/c3/c3c build)
+        mkdir -p assets
+        /tmp/git-heatmap/build/git-heatmap > assets/heatmap.svg
+
+    - name: Commit changes
+      run: |
+        git add assets/heatmap.svg
+
+        if git diff --cached --quiet; then
+          echo 'SVG has not changed'
+          exit 0
+        fi
+
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git commit -m 'chore: update Heatmap SVG'
+        git push
