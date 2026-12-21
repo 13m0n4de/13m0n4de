@@ -32,7 +32,6 @@
   <text x="0" y="65" dominant-baseline="central">Fri</text>
 </g>
 <g transform="translate(34, 23)">
-  <rect x="0" y="0" rx="2" width="10" height="10" fill="#4d6d74" />
   <rect x="0" y="12" rx="2" width="10" height="10" fill="#649393" />
   <rect x="0" y="24" rx="2" width="10" height="10" fill="#363a4f" />
   <rect x="0" y="36" rx="2" width="10" height="10" fill="#363a4f" />
@@ -397,9 +396,10 @@
   <rect x="612" y="60" rx="2" width="10" height="10" fill="#363a4f" />
   <rect x="612" y="72" rx="2" width="10" height="10" fill="#363a4f" />
   <rect x="624" y="0" rx="2" width="10" height="10" fill="#363a4f" />
+  <rect x="624" y="12" rx="2" width="10" height="10" fill="#363a4f" />
 </g>
 <g transform="translate(34, 111)">
-  <text x="0" y="5" dominant-baseline="central">375 contributions in the last 12 months</text>
+  <text x="0" y="5" dominant-baseline="central">372 contributions in the last 12 months</text>
   <text x="541" y="5" dominant-baseline="central" text-anchor="end">Less</text>
   <rect x="546" y="0" rx="2" width="10" height="10" fill="#363a4f" />
   <rect x="558" y="0" rx="2" width="10" height="10" fill="#4d6d74" />
