@@ -24,7 +24,11 @@ jobs:
         git clone --depth 1 'https://codeberg.org/13m0n4de/git-heatmap' /tmp/git-heatmap
         (cd /tmp/git-heatmap && /tmp/c3/c3c build)
         mkdir -p assets
-        /tmp/git-heatmap/build/git-heatmap > assets/heatmap.svg
+        /tmp/git-heatmap/build/git-heatmap \
+          --github 13m0n4de \
+          --gitlab 13m0n4de \
+          --codeberg 13m0n4de \
+          > assets/heatmap.svg
 
     - name: Commit changes
       run: |
