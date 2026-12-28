@@ -5,6 +5,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  TZ: Asia/Shanghai
 jobs:
   update-svg:
     name: Update Heatmap SVG
