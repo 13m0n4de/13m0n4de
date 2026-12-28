@@ -45,3 +45,6 @@ jobs:
         git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
         git commit -m 'chore: update Heatmap SVG'
         git push
+
+    - name: Purge jsDelivr cache
+      run: curl -fsSL https://purge.jsdelivr.net/gh/13m0n4de/13m0n4de@main/assets/heatmap.svg
