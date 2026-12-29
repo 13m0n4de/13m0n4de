@@ -31,9 +31,6 @@
   <text x="0" y="65" dominant-baseline="central">Fri</text>
 </g>
 <g transform="translate(34, 23)">
-  <rect x="0" y="12" rx="2" width="10" height="10" fill="#363a4f">
-    <title>0 contributions on 2025-12-29</title>
-  </rect>
   <rect x="0" y="24" rx="2" width="10" height="10" fill="#363a4f">
     <title>0 contributions on 2025-12-30</title>
   </rect>
@@ -1125,6 +1122,9 @@
   </rect>
   <rect x="624" y="12" rx="2" width="10" height="10" fill="#78b6b0">
     <title>8 contributions on 2026-12-28</title>
+  </rect>
+  <rect x="624" y="24" rx="2" width="10" height="10" fill="#363a4f">
+    <title>0 contributions on 2026-12-29</title>
   </rect>
 </g>
 <g transform="translate(34, 111)">
